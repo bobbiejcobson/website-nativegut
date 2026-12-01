@@ -1,0 +1,28 @@
+# NativeGut Product Overview
+
+> Independent overview of NativeGut, a canine digestive supplement scoop; funded by affiliate commissions and not operated by the brand or a seller. Facts checked 1 December 2026.
+
+## Key facts
+- Supplied in 30-scoop jars; the jar label gives the serving amount.
+- The brand's label image was unreadable, so allergens are unconfirmed.
+- Sold through the brand's own website.
+- The returns and terms pages word the jar-return requirement differently.
+- A clinical trial of the finished product was not found.
+- Prices per order page: 1 Jar Package $69/bottle, total $69 (Shipping $9.99 extra), 6 Jar Package $39/bottle, total $234 (No shipping fee + both bonus ebooks), 3 Jar Package $59/bottle, total $177 (No shipping fee + 1 bonus ebook)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://website-nativegut.vercel.app/): overview and product information
+- [Benefits](https://website-nativegut.vercel.app/#benefits)
+- [How It Works](https://website-nativegut.vercel.app/#how-it-works)
+- [Ingredients](https://website-nativegut.vercel.app/#ingredients)
+- [Pricing](https://website-nativegut.vercel.app/#pricing)
+- [FAQ](https://website-nativegut.vercel.app/#faqs)
+- [Sources](https://website-nativegut.vercel.app/#sources): educational resources
+- [Privacy Policy](https://website-nativegut.vercel.app/privacy-policy/)
+- [Terms of Use](https://website-nativegut.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://website-nativegut.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://website-nativegut.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://website-nativegut.vercel.app/shipping-policy/)
+- [Refund Policy](https://website-nativegut.vercel.app/refund-policy/)
